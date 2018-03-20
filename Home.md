@@ -27,7 +27,6 @@ KANSOテーマを使っている場合は、以下。
         {{login_form}}
         <p class="uk-text-right">
             <button class="uk-button uk-button-default uk-modal-close" type="button">閉じる</button>
-            <button class="uk-button uk-button-primary" type="button">ログイン</button>
         </p>
     </div>
 </div>
