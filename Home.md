@@ -15,7 +15,7 @@ KANSOテーマを使っている場合は、以下。
     <h3><span class="uk-icon"></span> お知らせ </h3>
     <p>この記事は、{{product_name}} 会員限定です。</p>
     <p class="uk-text-center">
-        <a href="{{product_url}}" class="uk-button uk-button-primary " title="お申し込み">お申し込み</a> <button class="uk-button uk-button-default" type="button" uk-toggle="target: #{{modal_id}}">会員ログイン</button>
+        <a href="{{product_url}}" class="uk-button uk-button-primary " title="お申し込み">お申し込み</a> <button class="uk-button uk-button-default" type="button" uk-toggle="target: #{{modal_id}}" {{display_none}}>会員ログイン</button>
 </p>
 <p>{{message}}</p>
 </div>
@@ -74,5 +74,4 @@ KANSOテーマを使っている場合は、以下。
 ```
 
 のように使う。
-
 
