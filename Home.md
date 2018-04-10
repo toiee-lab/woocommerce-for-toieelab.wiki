@@ -17,21 +17,4 @@ WooCommerce の商品と連動して「ページの閲覧制限」を行うた�
 
 
 
-### 関連記事表示
-
-購入している「記事一覧」を作成することができる(ulで出力)。
-
-```
-[wc-restrict-list cat="category slug"]
-```
-
-例えば、
-
-```
-## 購入している「といリブ」一覧
-
-[wc-restrict-list cat="toieelib"]
-```
-
-のように使う。
 
