@@ -17,6 +17,8 @@ toiee.jp での運用のために、WooCommerce を機能拡張するプラグ�
     - [[カスタムタブ機能]]
     - [[Seriously Simple Podcast連動]]
     - [[Podcastチャンネル一覧生成]]
+    - [[Mailerlite連携]]
+    - [[Mailerliteグループ連携]]
 
 
 
